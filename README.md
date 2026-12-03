@@ -13,10 +13,9 @@ Mu-OCR is a document parsing model distilled from [OvisOCR2](https://huggingface
 | Model | Overall ↑ | Text<sup>Edit</sup> ↓ | Formula<sup>CDM</sup> ↑ | Table<sup>TEDS</sup> ↑ | Table<sup>TEDS-S</sup> ↑ | Read Order<sup>Edit</sup> ↓ |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Mu-OCR | 96.6436 | 0.026530 | 97.8038 | 94.7800 | 97.1515 | 0.111771 |
-| OvisOCR2 (Reproduced) | 96.5586 | 0.026492 | 97.5317 | 94.7933 | 97.1697 | 0.111737 |
-| OvisOCR2 (Official) | 96.58 | 0.025 | 97.53 | 94.76 | 97.16 | 0.111 |
+| OvisOCR2 | 96.5586 | 0.026492 | 97.5317 | 94.7933 | 97.1697 | 0.111737 |
 
-*Source: Official OvisOCR2 results are from the [OvisOCR2 Technical Report](https://arxiv.org/abs/2607.13639). Mu-OCR and reproduced OvisOCR2 results are from our local evaluation under the same inference and evaluation settings.*
+*Source: Both Mu-OCR and OvisOCR2 results are from our local evaluation under the same inference and evaluation settings.*
 
 ## Reproduce on OmniDocBench
 
@@ -61,10 +60,9 @@ The Markdown predictions, inference logs, detailed evaluation results and `score
 | Model | Average ↑ | Scanning ↑ | Warping ↑ | Screen-Photography ↑ | Illumination ↑ | Skew ↑ |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Mu-OCR | 92.35 | 93.77 | 91.52 | 92.98 | 93.13 | 90.37 |
-| OvisOCR2 (Reproduced) | 92.23 | 93.73 | 91.27 | 93.05 | 92.90 | 90.22 |
-| OvisOCR2 (Official) | 92.29 | 93.77 | 91.40 | 93.09 | 92.88 | 90.33 |
+| OvisOCR2 | 92.23 | 93.73 | 91.27 | 93.05 | 92.90 | 90.22 |
 
-*Source: Official OvisOCR2 results are reported on the [OvisOCR2 model card](https://huggingface.co/ATH-MaaS/OvisOCR2). Mu-OCR and reproduced OvisOCR2 are evaluated locally on [Real5-OmniDocBench](https://huggingface.co/datasets/PaddlePaddle/Real5-OmniDocBench) under the same inference and evaluation settings, using the official OmniDocBench v1.5 evaluator and Docker environment.*
+*Source: Both Mu-OCR and OvisOCR2 results are from our local evaluation under the same inference and evaluation settings, using the official OmniDocBench v1.5 evaluator and Docker environment.*
 
 ### Wild-OmniDocBench
 
@@ -73,9 +71,9 @@ The Markdown predictions, inference logs, detailed evaluation results and `score
 | Model | Overall ↑ | Text<sup>Edit</sup> ↓ | Formula<sup>CDM</sup> ↑ | Table<sup>TEDS</sup> ↑ | Table<sup>TEDS-S</sup> ↑ | Read Order<sup>Edit</sup> ↓ |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Mu-OCR | 87.75 | 0.128 | 90.03 | 86.00 | 90.19 | 0.195 |
-| OvisOCR2 (Reproduced) | 87.56 | 0.131 | 90.28 | 85.52 | 89.50 | 0.199 |
+| OvisOCR2 | 87.56 | 0.131 | 90.28 | 85.52 | 89.50 | 0.199 |
 
-*Source: Both models are evaluated locally on [Wild-OmniDocBench](https://github.com/VirtualLUOUCAS/Wild_OmniDocBench) under the same inference and evaluation settings, using the official OmniDocBench v1.6 evaluator and Docker environment.*
+*Source: Both Mu-OCR and OvisOCR2 results are from our local evaluation under the same inference and evaluation settings., using the official OmniDocBench v1.6 evaluator and Docker environment.*
 
 In addition to the page-level evaluation, we also report element-level results on Wild-OmniDocBench under the same settings.
 
@@ -84,7 +82,7 @@ In addition to the page-level evaluation, we also report element-level results o
 | Model | Overall ↑ | Text<sup>Edit</sup> ↓ | Formula<sup>CDM</sup> ↑ | Table<sup>TEDS</sup> ↑ | Table<sup>TEDS-S</sup> ↑ | Read Order<sup>Edit</sup> ↓ |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Mu-OCR | 78.24 | 0.366 | 92.03 | 79.33 | 83.35 | 0.195 |
-| OvisOCR2 (Reproduced) | 77.71 | 0.375 | 91.69 | 78.97 | 82.95 | 0.199 |
+| OvisOCR2 | 77.71 | 0.375 | 91.69 | 78.97 | 82.95 | 0.199 |
 
 Although the page-level formula CDM decreases slightly, the element-level formula CDM increases from 91.69 to 92.03. The two aggregation schemes weight pages and individual elements differently. Mu-OCR improves the overall score under both aggregation schemes, with improvements across all reported element-level metrics.
 
