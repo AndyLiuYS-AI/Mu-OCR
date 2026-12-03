@@ -1,0 +1,10 @@
+Mu-OCR
+
+The parser and visual-region utilities are adapted from the inference examples
+published by Alibaba Cloud in the OvisOCR2 model card:
+https://huggingface.co/ATH-MaaS/OvisOCR2#inference
+Copyright 2026 Alibaba Cloud
+Licensed under the Apache License, Version 2.0.
+
+Modifications: Mu-OCR naming, default model repository, module organization,
+and a command-line wrapper. The underlying model architecture is Qwen3.5.
