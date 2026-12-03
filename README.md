@@ -73,7 +73,7 @@ The Markdown predictions, inference logs, detailed evaluation results and `score
 | Mu-OCR | 87.75 | 0.128 | 90.03 | 86.00 | 90.19 | 0.195 |
 | OvisOCR2 | 87.56 | 0.131 | 90.28 | 85.52 | 89.50 | 0.199 |
 
-*Source: Both Mu-OCR and OvisOCR2 results are from our local evaluation under the same inference and evaluation settings., using the official OmniDocBench v1.6 evaluator and Docker environment.*
+*Source: Both Mu-OCR and OvisOCR2 results are from our local evaluation under the same inference and evaluation settings, using the official OmniDocBench v1.6 evaluator and Docker environment.*
 
 In addition to the page-level evaluation, we also report element-level results on Wild-OmniDocBench under the same settings.
 
