@@ -68,12 +68,25 @@ The Markdown predictions, inference logs, detailed evaluation results and `score
 
 ### Wild-OmniDocBench
 
+**Page-level results**
+
 | Model | Overall ↑ | Text<sup>Edit</sup> ↓ | Formula<sup>CDM</sup> ↑ | Table<sup>TEDS</sup> ↑ | Table<sup>TEDS-S</sup> ↑ | Read Order<sup>Edit</sup> ↓ |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Mu-OCR | 87.75 | 0.128 | 90.03 | 86.00 | 90.19 | 0.195 |
 | OvisOCR2 (Reproduced) | 87.56 | 0.131 | 90.28 | 85.52 | 89.50 | 0.199 |
 
 *Source: Both models are evaluated locally on [Wild-OmniDocBench](https://github.com/VirtualLUOUCAS/Wild_OmniDocBench) under the same inference and evaluation settings, using the official OmniDocBench v1.6 evaluator and Docker environment.*
+
+In addition to the page-level evaluation, we also report element-level results on Wild-OmniDocBench under the same settings.
+
+**Element-level results**
+
+| Model | Overall ↑ | Text<sup>Edit</sup> ↓ | Formula<sup>CDM</sup> ↑ | Table<sup>TEDS</sup> ↑ | Table<sup>TEDS-S</sup> ↑ | Read Order<sup>Edit</sup> ↓ |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Mu-OCR | 78.24 | 0.366 | 92.03 | 79.33 | 83.35 | 0.195 |
+| OvisOCR2 (Reproduced) | 77.71 | 0.375 | 91.69 | 78.97 | 82.95 | 0.199 |
+
+Although the page-level formula CDM decreases slightly, the element-level formula CDM increases from 91.69 to 92.03. The two aggregation schemes weight pages and individual elements differently. Mu-OCR improves the overall score under both aggregation schemes, with improvements across all reported element-level metrics.
 
 ## License
 
